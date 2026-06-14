@@ -26,38 +26,38 @@ pip install requests beautifulsoup4
 ## Usage
 Basic (provide username on the command line):
 ```bash
-python ss.py abed.aleasa
+python ss.py luna_sun42
 ```
 
 Interactive (prompted):
 ```bash
 python ss.py
-# then type username when prompted
+# then type username (for example: luna_sun42) when prompted
 ```
 
 Example output (truncated):
 ```json
 {
-  "username": "abed.aleasa",
+  "username": "luna_sun42",
   "checked_at": "2026-06-14T12:34:56Z",
   "results": {
     "twitter": [
       {
-        "url": "https://twitter.com/abed.aleasa",
+        "url": "https://twitter.com/luna_sun42",
         "ok": false,
         "status": 404,
-        "final_url": "https://twitter.com/abed.aleasa",
+        "final_url": "https://twitter.com/luna_sun42",
         "title": null,
         "confidence": 0.0
       }
     ],
     "github": [
       {
-        "url": "https://github.com/abed.aleasa",
+        "url": "https://github.com/luna_sun42",
         "ok": true,
         "status": 200,
-        "final_url": "https://github.com/abed.aleasa",
-        "title": "abed.aleasa (GitHub)",
+        "final_url": "https://github.com/luna_sun42",
+        "title": "luna_sun42 (GitHub)",
         "confidence": 0.9
       }
     ]
